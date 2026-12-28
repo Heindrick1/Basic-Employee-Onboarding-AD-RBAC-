@@ -1,10 +1,12 @@
 # Basic Employee Onboarding (AD)(RBAC)
 
 ## Problem Statement
-[Provide 3 to 5 sentences describing what was broken at Northstar Medical Group. Mention the MSP mismanagement, lack of structure, manual processes, and HIPAA risks that existed before your project.]
+As a newly hired IT professional at NorthStar Medical group, my first day began with an orientation and an introduction to the organization's IT infrastructure and operational environment. Following the orientation, I was assigned to identify and resolve several security and access management issues within the organization's Active Directory environment. During my initial assessment, I discovered that the organization lacked formal Role-Based Access Control (RBAC) policy, and several users were assigned to inappropriate security groups, creating potential unauthorized access and security risks. 
+My primary responsibility was to correct these misconfigurations, implement a structured RBAC framework, and ensure that users were granted appropriate access based on their job responsibilities. 
+The objectives is to enforce the privilege, reduce security risks, and align the organization's IT security practices with HIPAA security and risk management requirements to protect sensitive patient information.  
 
 ## Solution Overview
-[Provide 4 to 6 sentences describing what you built and how it solved the problem. Cover the new domain creation, the structural OU design, the security groups, the flat RBAC model, and how user provisioning was secured.]
+Solution was to implement a RBAC framework within Active Directory, review and correct existing user group memberships, and assign permissions based on job responsibilities. Enforce the principle of least privilege, conduct regular access reviews, and enable security auditing to reduce unauthorized access risk and support HIPAA compliance. 
 
 ## Video Walkthrough
 [Add your video walkthrough link placeholder here. You will record this tomorrow and update this link so visitors can see a live demonstration of your lab environment.]
@@ -26,5 +28,5 @@
 
 ## Key Accomplishments
 * Built NMG.com domain from scratch
-* [Add your second key accomplishment here]
-* [Add your third key accomplishment here]
+*Solved a mock ticket where a user was given the wrong access.
+  I fully documented my steps end-to-end
